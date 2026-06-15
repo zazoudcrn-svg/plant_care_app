@@ -18,7 +18,7 @@ gem "jbuilder"
 # Devise gem - used for authentication
 gem "devise"
 # Ruby LLM gem - used to connect to AI API
-gem "ruby_llm", "~> 1.2.0"
+gem "ruby_llm", "~> 1.16.0"
 # Cloudinary for images
 gem "cloudinary"
 
